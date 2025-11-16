@@ -1,0 +1,98 @@
+{
+	"easycom": {
+			"^u-(.*)": "@/uview-ui/components/u-$1/u-$1.vue"
+		},
+	"pages": [
+		{
+			"path": "pages/login/login"
+		},
+		{
+            "path" : "pages/login/login",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": ""
+            }
+            
+        },
+		{
+            "path" : "pages/womain/womain",
+            "style" :                                                                                    
+            {
+				
+            } 
+        },
+		{
+            "path" : "pages/woinfo/woinfo",
+            "style" :                                                                                    
+            {
+				"navigationBarTextStyle": "black",
+                "navigationBarTitleText": "生产报工",
+				"navigationBarBackgroundColor": "#F2F2F2"
+            } 
+        }
+        ,{
+            "path" : "pages/validate/validate1",
+            "style" :                                                                                    
+            {
+				"navigationBarTextStyle": "black",
+                "navigationBarTitleText": "上料验证",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/validate/validate2",
+            "style" :                                                                                    
+            {
+                "navigationBarTextStyle": "black",
+                "navigationBarTitleText": "上料验证",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/repo/stainrepo",
+            "style" :                                                                                    
+            {
+				"navigationBarTextStyle": "black",
+                "navigationBarTitleText": "报工",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+		,{
+		    "path" : "pages/repo/quality",
+		    "style" :                                                                                    
+		    {
+				"navigationBarTextStyle": "black",
+		        "navigationBarTitleText": "报工",
+		        "enablePullDownRefresh": false
+		    }
+		    
+		}
+		,{
+		    "path" : "pages/repo/yarnrepo",
+		    "style" :                                                                                    
+		    {
+				"navigationBarTextStyle": "black",
+		        "navigationBarTitleText": "报工",
+		        "enablePullDownRefresh": false
+		    }
+		    
+		}
+		,{
+		    "path" : "pages/repo/fabricrepo",
+		    "style" :                                                                                    
+		    {
+				"navigationBarTextStyle": "black",
+		        "navigationBarTitleText": "报工",
+		        "enablePullDownRefresh": false
+		    }
+		    
+		}
+
+    ],
+	"globalStyle": {
+		"navigationBarBackgroundColor": "white"
+	}
+}
